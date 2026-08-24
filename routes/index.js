@@ -1,8 +1,8 @@
 const express = require('express');
 const router = express.Router();
-//const userRoutes = require('./api/user.routes');
+const customerRoutes = require('./api/customer.routes');
 
-//router.use('/users', userRoutes);
+router.use('/customer', customerRoutes);
 
 router.get('/', (req, res) => {
   res.send('Welcome to the API');
